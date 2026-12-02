@@ -24,13 +24,14 @@
 # OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 # SOFTWARE.
 
-
+# MODIFIED BY ETHAN WOYCEHOSKI DEC 2nd 1:46 pm
+# ADDED MORE PIPES AND INCREASED STRAIGHT FITTING CHANCE
 VERSION=1.3.0
 
 M=32768  # Bash RANDOM maximum + 1
-p=1      # number of pipes
+p=5      # number of pipes
 f=75     # frame rate
-s=13     # probability of straight fitting
+s=300     # probability of straight fitting
 r=2000   # characters limit
 t=0      # iteration counter for -r character limit
 w=80     # terminal size
